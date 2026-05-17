@@ -1,4 +1,4 @@
-# @appneural/plugin-ai-pdf
+# @appneural/cli-plugin-ai-pdf
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides AI-powered PDF processing tools for the Appneural platform.
 ## Installation
 
 ```bash
-npm add @appneural/plugin-ai-pdf
+npm add @appneural/cli-plugin-ai-pdf
 ```
 
 ## Available Commands (using anx tools)
