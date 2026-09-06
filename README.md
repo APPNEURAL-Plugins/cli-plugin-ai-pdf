@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides AI-powered PDF processing tools for the Appneural platform. It enables users to extract, summarize, and manipulate PDF documents using intelligent commands and automation.
+This plugin provides AI-powered PDF processing tools for the APPNEURAL platform. It enables users to extract, summarize, and manipulate PDF documents using intelligent commands and automation.
 
 ## Benefits
 
